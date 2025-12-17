@@ -1,74 +1,261 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
+import { useState } from "react";
 
 export default function FeaturesMenu() {
   const [open, setOpen] = useState(false);
 
   return (
-    <div
-      className="relative"
-      onMouseEnter={() => setOpen(true)}
-      onMouseLeave={() => setOpen(false)}
-    >
-      <button className="text-md  text-gray-800 px-5 py-3 rounded-xl transition-all ease-in-out duration-300 hover:text-black hover:bg-white hover:shadow-md ">
+    <div onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      {/* Trigger */}
+      <button
+        className="
+          text-md text-gray-800 px-5 py-2 rounded-xl
+          transition-all duration-300
+          hover:text-black hover:bg-white hover:shadow-md
+        "
+      >
         Features
       </button>
 
-      {open && (
-        <div className="top-full absolute left-0 mt-2 w-225 rounded-lg bg-white shadow-lg border border-gray-200 p-6 z-50">
-          <div className="grid grid-cols-3 gap-8 divide-x divide-gray-200">
-            {/* Column 1 */}
-            <div className="px-6">
-              <p className="mb-4 font-semibold">Top Features</p>
-              <ul className="space-y-3 text-gray-700">
-                <li>Virtual Numbers</li>
-                <li>Voice Greeting</li>
-                <li>Interactive Voice Response</li>
-                <li>Callback for Missed Calls</li>
-                <li>Call Recording</li>
-                <li>Statistics and Reporting</li>
-                <li>Integrations</li>
+      {/* Mega menu */}
+      <div
+        className={`
+          absolute left-0 top-full w-full
+          bg-muted border-b border-border z-50
+          transition-opacity duration-200
+          ${open ? "opacity-100 visible" : "opacity-0 invisible"}
+        `}
+      >
+        <div className="mx-auto max-w-7xl px-4 py-10">
+          <div className="flex">
+            <div className="flex-1 border-r border-border">
+              <h3 className="mb-6 font-semibold text-foreground">
+                Top Features
+              </h3>
+              <ul className="space-y-4">
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Virtual Numbers
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Voice Greeting
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Interactive Voice Response
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Callback for Missed Calls
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Call Recording
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Statistics and Reporting
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Whisper Messages
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Integrations
+                  </Link>
+                </li>
+                <li className="pt-4">
+                  <Link
+                    href="#"
+                    className="inline-flex items-center gap-1 text-sm font-medium text-accent-primary"
+                  >
+                    All Features <span>→</span>
+                  </Link>
+                </li>
               </ul>
-              <Link href="#" className="mt-4 inline-block text-pink-500">
-                All Features →
-              </Link>
             </div>
 
-            {/* Column 2 */}
-            <div className="px-6">
-              <p className="mb-4 font-semibold">By industries</p>
-              <ul className="space-y-3 text-gray-700">
-                <li>IT</li>
-                <li>Real Estate</li>
-                <li>Auto</li>
-                <li>Digital Marketing Agencies</li>
-                <li>E-commerce</li>
-                <li>Education</li>
-                <li>Healthcare</li>
-                <li>Call Center</li>
+            <div className="flex-1 px-16 border-r border-border">
+              <h3 className="mb-6 font-semibold text-foreground">
+                By industries
+              </h3>
+              <ul className="space-y-4">
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    IT
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Real Estate
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Auto
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Digital Marketing Agencies
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    E-commerce
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Education
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Healthcare
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    Call Center
+                  </Link>
+                </li>
+                <li className="pt-4">
+                  <Link
+                    href="#"
+                    className="inline-flex items-center gap-1 text-sm font-medium text-foreground"
+                  >
+                    More <span>→</span>
+                  </Link>
+                </li>
               </ul>
-              <Link href="#" className="mt-4 inline-block text-pink-500">
-                More →
-              </Link>
             </div>
 
-            {/* Column 3 */}
-            <div className="px-6">
-              <p className="mb-4 font-semibold">By departments</p>
-              <ul className="space-y-3 text-gray-700">
-                <li>For CEO</li>
-                <li>For CTO</li>
-                <li>For Head of Marketing</li>
-                <li>For Head of Sales</li>
-                <li>For Office Manager</li>
-                <li>For CRM Administrator</li>
+            <div className="flex-1 pl-16">
+              <h3 className="mb-6 font-semibold text-foreground">
+                By departments
+              </h3>
+              <ul className="space-y-4">
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for CEO
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for CTO
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for Commercial Director
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for Head of Marketing
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for Head of Sales
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for Office manager
+                  </Link>
+                </li>
+                <li>
+                  <Link
+                    href="#"
+                    className="text-sm text-foreground hover:text-accent-primary transition-colors"
+                  >
+                    for CRM Administrator
+                  </Link>
+                </li>
               </ul>
             </div>
           </div>
         </div>
-      )}
+      </div>
     </div>
   );
 }

@@ -18,7 +18,7 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-4 z-50 w-full transition-all duration-300 ${
+      className={`relative  inset-x-0 top-4 z-50 w-full transition-all duration-300 ${
         scrolled ? "bg-white/80 backdrop-blur-md shadow-sm" : "bg-transparent"
       }`}
     >
@@ -39,7 +39,7 @@ export default function Header() {
                   <Link
                     key={link.label}
                     href={link.href}
-                    className="text-md text-gray-800 px-5 py-3 rounded-xl transition-all ease-in-out duration-300 hover:text-black hover:bg-white hover:shadow-md "
+                    className="text-md text-gray-800 px-5 py-2 rounded-xl transition-all ease-in-out duration-300 hover:text-black hover:bg-white hover:shadow-md "
                   >
                     {link.label}
                   </Link>
